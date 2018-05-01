@@ -1,3 +1,5 @@
 - コンテナ削除イメージ削除　あとでまた使いそう
 
-https://qiita.com/tifa2chan/items/e9aa408244687a63a0ae
+　　　https://qiita.com/tifa2chan/items/e9aa408244687a63a0ae
+- docker-compose.ymlでversion:'2'と書くことについて
+　　　https://qiita.com/sivertigo/items/9baa73d922a68788402b
