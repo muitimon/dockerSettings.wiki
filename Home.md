@@ -9,3 +9,6 @@
 あとでする
 　　　　https://qiita.com/u6k/items/62c9797442a25ac52702
 https://gist.github.com/tos-kamiya/0fedd5145ea8cbbc053f57324944c671
+
+- ローカルのマウントの仕方について
+https://qiita.com/kxphotographer/items/4788a25d9ebe6a434e46
