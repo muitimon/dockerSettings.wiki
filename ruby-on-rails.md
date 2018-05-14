@@ -21,3 +21,7 @@ http://www.goofoo.jp/2011/11/1457
 理解するために結構参考になった
 mysqlのパスワードのこととかについて
 https://qiita.com/orangeboy/items/668dea05722706a11874
+
+- mySQLへのログインコマンド
+mysql -u root -p
+https://qiita.com/okuzawats/items/d3cd9f8aca7262715629
